@@ -357,6 +357,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **04.12.26:** - Changes for Selkies 2.3.0 and built in window manager.
 * **03.11.26:** - Add MaterialCraft.
 * **01.11.26:** - Add TextureCraft.
 * **18.10.26:** - Add FigCraft.
